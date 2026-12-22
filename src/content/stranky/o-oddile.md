@@ -19,6 +19,10 @@ Rádi v našich řadách uvítáme nové členy — děti i dospělé.
 
 Dům s pečovatelskou službou, Okružní 520, 257 41 Týnec nad Sázavou.
 
+## Podporovatelé
+
+- **Město Týnec nad Sázavou** – pravidelné dotační programy na podporu činnosti mládeže a pořádání turnajů
+
 ## Údaje o spolku
 
 - **Název:** TJ JAWA Brodce z.s.
